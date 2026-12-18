@@ -9,7 +9,7 @@ jobs:
         with: { node-version: 20 }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
-      - run: npm install
+      - run: npm install --legacy-peer-deps
       - run: sh scripts/prepare_web.sh
       - run: npx cap add android
       - run: sh scripts/patch_manifest.sh
