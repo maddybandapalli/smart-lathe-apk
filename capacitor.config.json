@@ -1,0 +1,3 @@
+{ "appId": "com.smartlathe.monitor", "appName": "Smart Lathe", "webDir": "www",
+  "server": { "androidScheme": "https", "cleartext": true },
+  "android": { "allowMixedContent": true } }
